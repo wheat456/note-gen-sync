@@ -33,3 +33,8 @@
 
 # 字体大小
 - **Altium Designer (AD)：** 建议使用 `Stroke Font`（矢量字体），`Height` 设为 `1.2mm` (或 `50mil`)，`Stroke Width` 设为 `0.2mm` (或 `8mil`)。
+
+
+
+# 查找元件
+在panel中通过PCB filter，例如`IsComponent and (Comment =  'GREEN' )`,近似查找用like
